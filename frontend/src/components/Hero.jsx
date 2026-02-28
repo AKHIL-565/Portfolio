@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FaLinkedinIn, FaGithub, FaReact, FaNodeJs } from 'react-icons/fa';
 import { MdEmail } from 'react-icons/md';
 import { SiJavascript, SiMongodb } from 'react-icons/si';
+import resume from '../assets/AKHIL_ A _Resume.pdf';
 
 const Hero = () => {
   const canvasRef = useRef(null);
@@ -332,7 +333,7 @@ const Hero = () => {
             <a href="#contact" className="hero-btn hero-btn--primary">
               Contact us
             </a>
-            <a href="#" download="Akhil-CV.pdf" className="hero-btn hero-btn--outline">
+            <a href={resume} download="AKHIL_A_Resume.pdf" className="hero-btn hero-btn--outline">
               Download CV
             </a>
           </motion.div>
