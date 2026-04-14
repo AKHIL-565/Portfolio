@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './Navbar.css';
-import resume from '../assets/AKHIL_ A _Resume.pdf';
+
 
 const Navbar = () => {
   const [activeSection, setActiveSection] = useState('home');
@@ -64,11 +64,11 @@ const Navbar = () => {
             <a href="#contact" className={activeSection === 'contact' ? 'nav-link active' : 'nav-link'} onClick={closeMobileMenu}>Contact</a>
           </li>
         </ul>
-        <a href={resume} download="AKHIL_A_Resume.pdf" className="resume-btn mobile-resume" onClick={closeMobileMenu}>Resume</a>
+        <a href="https://drive.google.com/file/d/1y8Hkd_-CzQtnNRSEsUif36QtPK15FT45/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="resume-btn mobile-resume" onClick={closeMobileMenu}>Resume</a>
       </div>
 
       <div className="nav-actions">
-        <a href={resume} download="AKHIL_A_Resume.pdf" className="resume-btn desktop-resume">Resume</a>
+        <a href="https://drive.google.com/file/d/1y8Hkd_-CzQtnNRSEsUif36QtPK15FT45/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="resume-btn desktop-resume">Resume</a>
         <div className={`hamburger ${isMobileMenuOpen ? 'active' : ''}`} onClick={toggleMobileMenu}>
           <span className="bar"></span>
           <span className="bar"></span>
